@@ -1,4 +1,4 @@
-package com.library.management.service.impl;
+package com.library.management.service;
 
 import com.library.management.dto.request.BookRequest;
 import com.library.management.dto.response.BookResponse;
