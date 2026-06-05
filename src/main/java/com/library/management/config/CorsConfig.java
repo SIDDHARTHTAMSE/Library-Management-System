@@ -1,4 +1,4 @@
-package com.librarymanagement.config;
+package com.library.management.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

@@ -1,8 +1,8 @@
-package com.librarymanagement.controller;
+package com.library.management.controller;
 
-import com.librarymanagement.dto.request.BookRequest;
-import com.librarymanagement.dto.response.BookResponse;
-import com.librarymanagement.service.BookService;
+import com.library.management.dto.request.BookRequest;
+import com.library.management.dto.response.BookResponse;
+import com.library.management.service.BookService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 

@@ -1,7 +1,7 @@
-package com.librarymanagement.service;
+package com.library.management.service;
 
-import com.librarymanagement.dto.request.BookRequest;
-import com.librarymanagement.dto.response.BookResponse;
+import com.library.management.dto.request.BookRequest;
+import com.library.management.dto.response.BookResponse;
 
 import java.util.List;
 

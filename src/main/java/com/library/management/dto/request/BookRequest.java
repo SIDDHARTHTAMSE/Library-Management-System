@@ -1,4 +1,4 @@
-package com.librarymanagement.dto.request;
+package com.library.management.dto.request;
 
 import lombok.Data;
 

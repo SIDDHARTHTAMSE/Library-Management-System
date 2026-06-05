@@ -1,11 +1,11 @@
-package com.librarymanagement.service.impl;
+package com.library.management.service.impl;
 
-import com.librarymanagement.dto.request.BookRequest;
-import com.librarymanagement.dto.response.BookResponse;
-import com.librarymanagement.entity.Book;
-import com.librarymanagement.exception.ResourceNotFoundException;
-import com.librarymanagement.repository.BookRepository;
-import com.librarymanagement.service.BookService;
+import com.library.management.dto.request.BookRequest;
+import com.library.management.dto.response.BookResponse;
+import com.library.management.entity.Book;
+import com.library.management.exception.ResourceNotFoundException;
+import com.library.management.repository.BookRepository;
+import com.library.management.service.BookService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

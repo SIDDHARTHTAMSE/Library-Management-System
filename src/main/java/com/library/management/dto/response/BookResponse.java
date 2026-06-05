@@ -1,4 +1,4 @@
-package com.librarymanagement.dto.response;
+package com.library.management.dto.response;
 
 import lombok.Builder;
 import lombok.Data;

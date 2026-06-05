@@ -1,4 +1,4 @@
-package com.librarymanagement.common;
+package com.library.management.common;
 
 import jakarta.persistence.*;
 import lombok.Getter;

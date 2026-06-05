@@ -1,8 +1,8 @@
-package com.librarymanagement.mapper;
+package com.library.management.mapper;
 
-import com.librarymanagement.dto.request.BookRequest;
-import com.librarymanagement.dto.response.BookResponse;
-import com.librarymanagement.entity.Book;
+import com.library.management.dto.request.BookRequest;
+import com.library.management.dto.response.BookResponse;
+import com.library.management.entity.Book;
 
 public class BookMapper {
 

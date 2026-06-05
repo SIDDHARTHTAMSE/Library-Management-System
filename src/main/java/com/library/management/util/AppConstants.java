@@ -1,4 +1,4 @@
-package com.librarymanagement.util;
+package com.library.management.util;
 
 public class AppConstants {
 

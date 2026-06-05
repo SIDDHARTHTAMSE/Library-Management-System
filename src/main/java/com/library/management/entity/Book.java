@@ -1,4 +1,4 @@
-package com.librarymanagement.entity;
+package com.library.management.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
