@@ -10,8 +10,19 @@ public class GlobalExceptionHandler {
 
     @ExceptionHandler(ResourceNotFoundException.class)
     @ResponseStatus(HttpStatus.NOT_FOUND)
-    public Map<String, String> handleException(
+    public Map<String, String> handleResourceNotFoundException(
             ResourceNotFoundException ex) {
+
+        return Map.of(
+                "message",
+                ex.getMessage()
+        );
+    }
+
+    @ExceptionHandler(DuplicateResourceException.class)
+    @ResponseStatus(HttpStatus.CONFLICT)
+    public Map<String, String> handleDuplicateResourceException(
+            DuplicateResourceException ex) {
 
         return Map.of(
                 "message",
